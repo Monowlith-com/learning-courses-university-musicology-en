@@ -1,0 +1,58 @@
+---
+document_id: university_musicology_en:_introduction
+series_id: university_musicology_en:_index
+series_part: 1
+document_version: 1.0.0
+created: '2026-12-02'
+updated: '2026-12-02'
+title: Introduction – Musicology
+author: Stephan Kühn
+document_type: Introduction
+project_name: Learning Courses
+course: Musicology
+language: en
+group: Introduction
+study_level: Bachelor foundations
+study_role: Support
+categories:
+- Education/Learning Courses
+- University/Musicology
+keywords:
+- Musicology
+- Introduction – Musicology
+website: https://monowlith.com
+github: https://github.com/monowlith-com/learning-courses-university-musicology-en
+license: CC BY-NC-SA 4.0 International
+---
+
+# Introduction – Musicology {#einfuehrung}
+
+## Subject {#S1}
+
+Musicology investigates music as a sounding, historical, social and cultural practice. It connects structural analysis with source criticism, perception research and ethnographic methods.
+
+## Development and relevance {#S2}
+
+Research on written and oral traditions and musical institutions developed into an interdisciplinary field. Digital methods now complement analytical listening and historical research.
+
+## Guiding questions {#S3}
+
+How is sound organized? What do notation and performance reveal about musical traditions? How are music, perception, social practice and media connected?
+
+## Methods {#S4}
+
+We use original pitch sequences and rhythm models, formal analysis, comparative source work and illustrative audio and corpus data. Historical and cultural interpretations remain contextual.
+
+## Applications {#S5}
+
+Applications include editions, archives, music mediation, sound and reception research. This course replaces neither instrumental studies, ear-training examinations nor supervised fieldwork.
+
+## Start the course {#S6}
+
+[Course overview](20-Overview.md)
+
+## Sources {#S7}
+
+- [Universität Heidelberg – Musikwissenschaft Bachelor 25 %](https://www.uni-heidelberg.de/de/studium/alle-studienfaecher/musikwissenschaft/musikwissenschaft-bachelor-25?overlay=menu) · Curricular orientation · Last accessed: 2026-12-02
+- [Universität zu Köln – Profil und Voraussetzungen](https://musikwissenschaft.phil-fak.uni-koeln.de/studium/studium-uebersicht/bachelor/profil-und-voraussetzungen) · Curricular orientation · Last accessed: 2026-12-02
+- [Universität zu Köln – Studium](https://musikwissenschaft.phil-fak.uni-koeln.de/studium) · Curricular orientation · Last accessed: 2026-12-02
