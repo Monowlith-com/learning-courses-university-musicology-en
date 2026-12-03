@@ -1,10 +1,10 @@
 ---
 document_id: university_musicology_en:_study_path
 series_id: university_musicology_en:_index
-series_part: 27
-document_version: 1.0.0
+series_part: 31
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Study path – Musicology
 author: Stephan Kühn
 document_type: Study path
@@ -42,9 +42,13 @@ Follow module order. Check concepts, sources and calculations where applicable; 
 7. [Sources and digital methods](30-M07-L01.md) – Source criticism, editions and provenance; Digital audio data and spectral analysis; Corpus research and research design
 8. [Applications and synthesis](30-M08-L01.md) – Performance practice and interpretation; Music mediation, aesthetics and reception; Project: comparative music analysis
 
+9. [M9 – Advanced analysis and research](30-M09-L01.md) — post-tonal analysis, Balinese ensemble practice, listening analysis, research reading and empirical design.
+
+**Bridge to master-level study:** Complete M1–M8 including the project analysis independently; review modular arithmetic, source criticism, sampling and descriptive statistics. M9-L1/L2 extend bachelor-level methods; M9-L3/L4 introduce master-level methods. Advanced statistics, languages, supervised fieldwork and an independent scholarly thesis remain further areas of study.
+
 ## Completion {#S3}
 
-Complete the final project lesson. Evaluate model, calculations, uncertainty and limitations using the rubric; preserve raw data and analysis for reproducibility. No formal certification.
+Complete the project lesson [M8-L3](30-M08-L03.md) and research exercise [M9-L4](30-M09-L04.md). Evaluate model, calculations, uncertainty and limitations using the rubric; preserve raw data and analysis for reproducibility. No formal certification.
 
 ## References and return {#S4}
 

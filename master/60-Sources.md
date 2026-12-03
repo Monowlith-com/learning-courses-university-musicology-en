@@ -1,10 +1,10 @@
 ---
 document_id: university_musicology_en:_sources
 series_id: university_musicology_en:_index
-series_part: 28
-document_version: 1.0.0
+series_part: 32
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Source register – Musicology
 author: Stephan Kühn
 document_type: Sources
@@ -54,6 +54,13 @@ license: CC BY-NC-SA 4.0 International
 - [librosa – Short-time Fourier transform, documentation](https://librosa.org/doc-playground/main/generated/librosa.stft.html) · M7-L2 · Last accessed: 2026-12-02
 - [Universität zu Köln – harMo13, Korpusanalyse](https://musikwissenschaft.phil-fak.uni-koeln.de/forschung/laufende-projekte/harmo13-die-harmonik-in-drei-und-vierstimmigen-motetten-des-13-jahrhunderts-eine-korpusanalyse) · M7-L3, M8-L3 · Last accessed: 2026-12-02
 - [Library of Congress – Primary Sources for Musical Learning: Analyzing Primary Sources through Movement](https://blogs.loc.gov/teachers/2019/04/primary-sources-for-musical-learning-analyzing-primary-sources-through-movement/) · M8-L2 · Last accessed: 2026-12-02
+- [Open Music Theory – Analyzing atonal music](https://openmusictheory.github.io/atonal.html) · Background and further study; original examples and exercises · Last accessed: 2026-12-03 · [M9-L1](30-M09-L01.md)
+- [Open Music Theory – Twelve-Tone Music: Operations](https://openmusictheory.github.io/twelveToneOperations.html) · Background and further study; original examples and exercises · Last accessed: 2026-12-03 · [M9-L1](30-M09-L01.md)
+- [Tyler Yamin – Defending the Past, Present, and Future of Gamelan Semara Pegulingan Saih Pitu in Kamasan, Bali](https://asia.si.edu/research/essays/yamin/) · Background and further study; original examples and exercises · Last accessed: 2026-12-03 · [M9-L2](30-M09-L02.md)
+- [University of Uppsala – Analysing Music without a Score](https://www.uu.se/en/study/course?query=5MU073) · Background and further study; original examples and exercises · Last accessed: 2026-12-03 · [M9-L3](30-M09-L03.md)
+- [University of Uppsala – Musicological Text Studies](https://www.uu.se/en/study/course?query=5MU077) · Background and further study; original examples and exercises · Last accessed: 2026-12-03 · [M9-L4](30-M09-L04.md)
+- [Universität zu Köln – 1-Fach-MA Musikwissenschaft](https://phil-fak.uni-koeln.de/studium/master/master-faecher/musikwissenschaft/1f-ma-musikwissenschaft) · Background and further study; original examples and exercises · Last accessed: 2026-12-03 · [M9-L4](30-M09-L04.md) · Introduction
+- [OpenStax – Psychology 2e, 2.2 Approaches to Research](https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research) · Observation, comparison and experimental control · Last accessed: 2026-12-03 · [M9-L4](30-M09-L04.md)
 
 ## Provenance {#S3}
 
