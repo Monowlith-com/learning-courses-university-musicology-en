@@ -2,9 +2,9 @@
 document_id: university_musicology_en:_introduction
 series_id: university_musicology_en:_index
 series_part: 1
-document_version: 1.0.1
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Introduction – Musicology
 author: Stephan Kühn
 document_type: Introduction
@@ -52,6 +52,8 @@ Applications include editions, archives, music mediation, sound and reception re
 Acoustics and psychology explain physical and perceptual aspects; history and anthropology help interpret sources and social practices. Computing enables algorithmic analysis of musical data. The disciplinary perspective combines these approaches without equating sound with its cultural meaning.
 
 Digital analysis complements notation and performance studies. Data selection, different notation systems and recording rights, however, limit which comparisons are appropriate.
+
+After M2, M10-L1 provides Bachelor-level depth; M10-L2 assumes M7-L2 and research design in M9-L4. Extend the analysis project with a justified cadence analysis or a documented evaluation of event detection.
 
 ## Start the course {#S6}
 

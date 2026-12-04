@@ -1,10 +1,10 @@
 ---
 document_id: university_musicology_en:_study_path
 series_id: university_musicology_en:_index
-series_part: 31
-document_version: 1.0.1
+series_part: 42
+document_version: 1.0.3
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Study path – Musicology
 author: Stephan Kühn
 document_type: Study path
@@ -46,6 +46,18 @@ Follow module order. Check concepts, sources and calculations where applicable; 
 
 **Bridge to master-level study:** Complete M1–M8 including the project analysis independently; review modular arithmetic, source criticism, sampling and descriptive statistics. M9-L1/L2 extend bachelor-level methods; M9-L3/L4 introduce master-level methods. Advanced statistics, languages, supervised fieldwork and an independent scholarly thesis remain further areas of study.
 
+After M2, M10-L1 provides Bachelor-level depth; M10-L2 assumes M7-L2 and research design in M9-L4. Extend the analysis project with a justified cadence analysis or a documented evaluation of event detection.
+
+[M10-L1 – Tonicization, modulation and harmonic ambiguity](30-M10-L01.md) · [M10-L2 – Music information retrieval: events and evaluation](30-M10-L02.md)
+
+**Extended Bachelor and Master pathway:**
+
+- [M11 – Part writing and formal analysis](30-M11-L01.md) – Write an SATB cadence and locate voice-leading errors.; Classify non-chord tones by approach, metric placement and resolution.; Infer formal boundaries using thematic and harmonic criteria and document fugal entries.
+- [M12 – Musical cultures in global contexts](30-M12-L01.md) – Analyze raga as a system of melodic behavior and tala as a cyclical frame of reference.; Transcribe a layered time structure and distinguish ensemble roles.; Investigate sound organization and social performance contexts separately in Andean recordings.
+- [M13 – Music theatre, media and research practice](30-M13-L01.md) – Analyze text, voice, orchestra and stage action as distinct layers of meaning.; Design a within-participant controlled experiment and interpret a paired difference.; Collate source variants and model a transparent editorial decision.
+
+Complete the prerequisites of each lesson before the elective specializations; document the limits of the models and sources in your capstone work.
+
 ## Completion {#S3}
 
 Complete the project lesson [M8-L3](30-M08-L03.md) and research exercise [M9-L4](30-M09-L04.md). Evaluate model, calculations, uncertainty and limitations using the rubric; preserve raw data and analysis for reproducibility. No formal certification.
@@ -57,3 +69,8 @@ Complete the project lesson [M8-L3](30-M08-L03.md) and research exercise [M9-L4]
 - [Universität Heidelberg – Musikwissenschaft Bachelor 25 %](https://www.uni-heidelberg.de/de/studium/alle-studienfaecher/musikwissenschaft/musikwissenschaft-bachelor-25?overlay=menu) · Curricular orientation · Last accessed: 2026-12-02
 - [Universität zu Köln – Profil und Voraussetzungen](https://musikwissenschaft.phil-fak.uni-koeln.de/studium/studium-uebersicht/bachelor/profil-und-voraussetzungen) · Curricular orientation · Last accessed: 2026-12-02
 - [Universität zu Köln – Studium](https://musikwissenschaft.phil-fak.uni-koeln.de/studium) · Curricular orientation · Last accessed: 2026-12-02
+
+- [Universität zu Köln – Bachelor Musikwissenschaft](https://phil-fak.uni-koeln.de/studium/bachelor/bachelor-faecher/musikwissenschaft) · Foundations, methods and electives · Last accessed: 2026-12-04
+- [Universität zu Köln – 1-Fach-MA Musikwissenschaft](https://phil-fak.uni-koeln.de/studium/master/master-faecher/musikwissenschaft/1f-ma-musikwissenschaft) · Advanced modules and supplementary electives · Last accessed: 2026-12-04
+- [University of Oxford – Music BA](https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/music) · Analysis, critical listening, history and options · Last accessed: 2026-12-04
+- [University of Oxford – MSt Music (Musicology)](https://www.ox.ac.uk/admissions/graduate/courses/mst-music-musicology) · Research methods, seminars and dissertation · Last accessed: 2026-12-04

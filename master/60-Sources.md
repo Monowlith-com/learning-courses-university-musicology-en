@@ -1,10 +1,10 @@
 ---
 document_id: university_musicology_en:_sources
 series_id: university_musicology_en:_index
-series_part: 32
-document_version: 1.0.1
+series_part: 43
+document_version: 1.0.3
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Source register – Musicology
 author: Stephan Kühn
 document_type: Sources
@@ -32,6 +32,10 @@ license: CC BY-NC-SA 4.0 International
 - [Universität Heidelberg – Musikwissenschaft Bachelor 25 %](https://www.uni-heidelberg.de/de/studium/alle-studienfaecher/musikwissenschaft/musikwissenschaft-bachelor-25?overlay=menu) · Curricular orientation · Last accessed: 2026-12-02
 - [Universität zu Köln – Profil und Voraussetzungen](https://musikwissenschaft.phil-fak.uni-koeln.de/studium/studium-uebersicht/bachelor/profil-und-voraussetzungen) · Curricular orientation · Last accessed: 2026-12-02
 - [Universität zu Köln – Studium](https://musikwissenschaft.phil-fak.uni-koeln.de/studium) · Curricular orientation · Last accessed: 2026-12-02
+
+- [Universität zu Köln – Bachelor Musikwissenschaft](https://phil-fak.uni-koeln.de/studium/bachelor/bachelor-faecher/musikwissenschaft) · Foundations, methods and electives · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+- [University of Oxford – Music BA](https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/music) · Analysis, critical listening, history and options · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
+- [University of Oxford – MSt Music (Musicology)](https://www.ox.ac.uk/admissions/graduate/courses/mst-music-musicology) · Research methods, seminars and dissertation · Last accessed: 2026-12-04 · Used in [Study path](50-Study-Path.md)
 
 ## References and lesson mapping {#S2}
 
@@ -61,6 +65,21 @@ license: CC BY-NC-SA 4.0 International
 - [University of Uppsala – Musicological Text Studies](https://www.uu.se/en/study/course?query=5MU077) · Background and further study; original examples and exercises · Last accessed: 2026-12-03 · [M9-L4](30-M09-L04.md)
 - [Universität zu Köln – 1-Fach-MA Musikwissenschaft](https://phil-fak.uni-koeln.de/studium/master/master-faecher/musikwissenschaft/1f-ma-musikwissenschaft) · Background and further study; original examples and exercises · Last accessed: 2026-12-03 · [M9-L4](30-M09-L04.md) · Introduction
 - [OpenStax – Psychology 2e, 2.2 Approaches to Research](https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research) · Observation, comparison and experimental control · Last accessed: 2026-12-03 · [M9-L4](30-M09-L04.md)
+
+- [University of Puget Sound – Music Theory for the 21st-Century Classroom, Modulations with Diatonic Pivot Chords](https://musictheory.pugetsound.edu/mt21c/ModulationsWithDiatonicPivotChords.html) · Diatonic pivot chords · Last accessed: 2026-12-04 · Used in [M10-L1 – Tonicization, modulation and harmonic ambiguity](30-M10-L01.md)
+- [University of Puget Sound – Tonicization versus Modulation](https://musictheory.pugetsound.edu/mt21c/TonicizationVersusModulation.html) · Cadence and change of key · Last accessed: 2026-12-04 · Used in [M10-L1 – Tonicization, modulation and harmonic ambiguity](30-M10-L01.md)
+- [NYU Steinhardt – Music Info Retrieval](https://steinhardt.nyu.edu/courses/music-info-retrieval) · Interdisciplinary context and audio signal analysis · Last accessed: 2026-12-04 · Used in [M10-L2 – Music information retrieval: events and evaluation](30-M10-L02.md)
+
+- [University of Puget Sound – Voice Leading](https://musictheory.pugetsound.edu/mt21c/VoiceLeading.html) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M11-L1](30-M11-L01.md)
+- [University of Puget Sound – Introduction to Non-Chord Tones](https://musictheory.pugetsound.edu/mt21c/NonChordTonesIntroduction.html) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M11-L2](30-M11-L02.md)
+- [University of Puget Sound – Music Theory for the 21st-Century Classroom, chapters 24 and 30](https://musictheory.pugetsound.edu/mt21c/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M11-L3](30-M11-L03.md)
+- [Smithsonian National Museum of Asian Art – North Indian Classical Music: Krishna Mohan Bhatt, Anindo Chatterjee](https://asia-archive.si.edu/podcast/north-indian-classical-music-krishna-mohan-bhatt-sitar-anindo-chatterjee-tabla/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M12-L1](30-M12-L01.md)
+- [Smithsonian National Museum of Asian Art – South Indian Classical Music: Geetha Raja](https://asia-archive.si.edu/podcast/south-indian-classical-music-geetha-raja-vocals/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M12-L1](30-M12-L01.md)
+- [Smithsonian Folkways – Ewe Music of Ghana](https://folkways.si.edu/ewe-music-of-ghana/world/album/smithsonian) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M12-L2](30-M12-L02.md)
+- [Smithsonian Folkways – Mountain Music of Peru, Vol. 2](https://folkways.si.edu/mountain-music-of-peru-vol-2/american-indian-world/album/smithsonian) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M12-L3](30-M12-L03.md)
+- [Metropolitan Museum of Art – The Opera](https://www.metmuseum.org/fr/essays/the-opera) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M13-L1](30-M13-L01.md)
+- [University of Cambridge – Music Cognition & Culture Group](https://cms.mus.cam.ac.uk/groups/mcc/) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M13-L2](30-M13-L02.md)
+- [Music Encoding Initiative – Scholarly Editing with MEI, v4](https://music-encoding.org/guidelines/v4/content/scholarlyediting.html) · Further study; original examples and exercises · Last accessed: 2026-12-04 · [M13-L3](30-M13-L03.md)
 
 ## Provenance {#S3}
 

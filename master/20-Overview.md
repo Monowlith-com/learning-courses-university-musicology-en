@@ -2,9 +2,9 @@
 document_id: university_musicology_en:_index
 series_id: university_musicology_en:_index
 series_part: 2
-document_version: 1.0.1
+document_version: 1.0.3
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Course overview – Musicology
 author: Stephan Kühn
 document_type: Course overview
@@ -33,7 +33,7 @@ Free self-study course at introductory university level. No accredited degree. B
 
 ## Learning outcomes and scope {#S2}
 
-9 modules, 28 lessons. Analyze musical structures, distinguish historical sources and cultural contexts, interpret acoustic and digital data and produce a reproducible comparison.
+13 modules, 39 lessons. Analyze musical structures, distinguish historical sources and cultural contexts, interpret acoustic and digital data and produce a reproducible comparison.
 
 ## Modules and lessons {#S3}
 
@@ -116,6 +116,31 @@ Bachelor-level extensions and master-level introduction: post-tonal analysis, en
 - [M9-L2 – Music history and ensemble practice in Bali](30-M09-L02.md)
 - [M9-L3 – Listening analysis without a score](30-M09-L03.md)
 - [M9-L4 – Critical research reading and empirical design](30-M09-L04.md)
+
+### M10 – Harmony and digital music analysis
+
+After M2, M10-L1 provides Bachelor-level depth; M10-L2 assumes M7-L2 and research design in M9-L4. Extend the analysis project with a justified cadence analysis or a documented evaluation of event detection.
+
+- [M10-L1 – Tonicization, modulation and harmonic ambiguity](30-M10-L01.md)
+- [M10-L2 – Music information retrieval: events and evaluation](30-M10-L02.md)
+
+### M11 – Part writing and formal analysis
+
+- [M11-L1 – Four-part writing and seventh chords](30-M11-L01.md) – Write an SATB cadence and locate voice-leading errors.
+- [M11-L2 – Dissonance, suspension and melodic embellishment](30-M11-L02.md) – Classify non-chord tones by approach, metric placement and resolution.
+- [M11-L3 – Binary and ternary form, fugue](30-M11-L03.md) – Infer formal boundaries using thematic and harmonic criteria and document fugal entries.
+
+### M12 – Musical cultures in global contexts
+
+- [M12-L1 – Hindustani and Carnatic music: raga and tala](30-M12-L01.md) – Analyze raga as a system of melodic behavior and tala as a cyclical frame of reference.
+- [M12-L2 – Ewe ensembles: rhythm, dance and interaction](30-M12-L02.md) – Transcribe a layered time structure and distinguish ensemble roles.
+- [M12-L3 – Andean music: panpipes, community and change](30-M12-L03.md) – Investigate sound organization and social performance contexts separately in Andean recordings.
+
+### M13 – Music theatre, media and research practice
+
+- [M13-L1 – Opera and musical dramaturgy](30-M13-L01.md) – Analyze text, voice, orchestra and stage action as distinct layers of meaning.
+- [M13-L2 – Music psychology: controlled listening experiments](30-M13-L02.md) – Design a within-participant controlled experiment and interpret a paired difference.
+- [M13-L3 – Digital edition: variants and critical apparatus](30-M13-L03.md) – Collate source variants and model a transparent editorial decision.
 
 ## Support material {#S4}
 
